@@ -4,5 +4,8 @@ This repository contains the data processing and analysis pipeline for our study
 ## Repository Structure
 - `data/` – Processed datasets (metadata and raw count matrix)
 - `code/` – Code for preprocessing, differential expression analysis, and visualization
-- `figures/` – Output figures used in the manuscript
 - `README.md` – Project documentation
+
+## Paper
+Transcriptomic analysis of whole staged ovarian follicles reveals stage-specific folliculogenesis signatures in mice
+https://www.biorxiv.org/content/10.1101/2025.03.20.644278v1
